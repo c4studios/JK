@@ -39,3 +39,10 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+.vercel
+
+# impeccable working files (previews, review captures)
+.impeccable/mocks/
+.impeccable/review/
+.impeccable/questions/

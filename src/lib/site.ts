@@ -1,3 +1,13 @@
+// Every fact on the site comes from here, and every fact here traces to a
+// source. Business details: the original site.ts and the business's own
+// flyers (public/images/flyer 1.png and flyer 3.png); the phone and email also
+// appear on jkplumbingsolutions.com.au (checked 2 Oct 2026). Practical advice:
+// Sydney Water, linked on each item that uses it.
+//
+// Not allowed without the client's written confirmation: 24/7, same-day,
+// guarantees, reviews, ratings, insurance, years in business, prices. The
+// business's ute and flyers carry some of these; they stay off the site.
+
 export const site = {
   name: "JK Plumbing Solutions",
   legalName: "JK PLUMBING SOLUTIONS PTY LTD",
@@ -6,7 +16,6 @@ export const site = {
   plumbingLicence: "477160C",
   location: "Campbelltown",
   serviceArea: "Campbelltown, servicing all Sydney",
-  url: "https://www.jkplumbingsolutions.com.au",
   phone: {
     display: "0447 798 126",
     tel: "0447798126",
@@ -20,259 +29,210 @@ export const site = {
     instagramUrl: "https://www.instagram.com/jk_plumbingsolutionss/",
   },
   nav: [
-    { label: "Problems", href: "#problems" },
-    { label: "Services", href: "#services" },
-    { label: "About", href: "#about" },
+    { label: "What's wrong", href: "#problems" },
+    { label: "What we do", href: "#services" },
+    { label: "Our work", href: "#work" },
     { label: "Areas", href: "#areas" },
     { label: "Contact", href: "#contact" },
   ],
-  trustItems: [
-    "Licensed plumber",
-    "Licence 477160C",
-    "ABN 99 681 661 834",
-    "Campbelltown based",
-    "Sydney-wide work",
-  ],
+  // Flyer 1 services list, grouped. Flyer 3 for the camera-first method.
   services: [
     {
+      id: "drains",
       title: "Blocked drains",
-      description:
-        "Blocked sinks, toilets, stormwater and sewer lines assessed clearly before the fix is carried out.",
-      details: ["Drain clearing", "Camera investigation", "Cause explained"],
+      detail:
+        "Jet blasting, CCTV drain inspection and pipe locating. The camera goes down the line before the jetter does.",
     },
     {
-      title: "Hot water systems",
-      description:
-        "Fault finding, replacement advice and installation support when the hot water stops doing its job.",
-      details: ["Fault checks", "Replacements", "Maintenance"],
+      id: "hot-water",
+      title: "Hot water",
+      detail: "Fault finding, repairs and replacements.",
     },
     {
-      title: "Gas installations",
-      description:
-        "Licensed gas plumbing for new connections, appliance installs and practical upgrades.",
-      details: ["Gas connections", "Appliance installs", "Upgrade work"],
+      id: "gas",
+      title: "Gas fitting & LPG",
+      detail: "Gas connections and appliance installs.",
     },
     {
-      title: "General plumbing & maintenance",
-      description:
-        "The day-to-day plumbing jobs that keep homes and businesses working properly.",
-      details: ["Leaks and taps", "Toilets and fixtures", "Pipework repairs"],
+      id: "leaks",
+      title: "Leaks, taps & pipes",
+      detail: "Leak detection, dripping taps, burst pipes and general maintenance.",
     },
     {
-      title: "Renovations",
-      description:
-        "Bathroom, kitchen and laundry plumbing planned around trades, timing and the final finish.",
-      details: ["Bathrooms", "Kitchens", "Laundries"],
+      id: "renovations",
+      title: "Renovations & new builds",
+      detail:
+        "Bathrooms, kitchens and laundries. Rough-in, then fit-off once the tiling's done.",
     },
     {
-      title: "New builds",
-      description:
-        "Rough-ins, fit-offs and coordination for new homes, commercial spaces and project work.",
-      details: ["Rough-ins", "Fit-offs", "Project coordination"],
-    },
-    {
-      title: "Emergency repairs",
-      description:
-        "Urgent plumbing repairs with clear next steps and practical make-safe advice when needed.",
-      details: ["Leaks", "Burst pipes", "Blocked fixtures"],
-    },
-    {
-      title: "Commercial plumbing",
-      description:
-        "Plumbing support for businesses, fit-outs, maintenance issues and commercial premises.",
-      details: ["Fit-outs", "Maintenance", "Repairs"],
+      id: "commercial",
+      title: "Commercial",
+      detail: "Fit-outs, maintenance and repairs for shops, offices and sites.",
     },
   ],
-  commonProblems: [
-    {
-      title: "Water backing up or draining slowly",
-      description:
-        "Sinks, toilets, showers and outdoor drains can turn messy fast. Call through what is backing up and where it is happening.",
-      action: "Call about a blocked drain",
-    },
-    {
-      title: "No hot water or changing temperature",
-      description:
-        "If the system runs cold, cuts in and out, or is struggling to keep up, explain the system type and what has changed.",
-      action: "Call about hot water",
-    },
-    {
-      title: "Tap, toilet, pipe or fixture leaking",
-      description:
-        "Tell us what is leaking, whether water is still running, and if anything has been turned off already.",
-      action: "Call about a leak",
-    },
-    {
-      title: "Gas appliance or connection work",
-      description:
-        "For gas installations and connections, the job needs licensed plumbing and a clear scope before work starts.",
-      action: "Call about gas work",
-    },
-    {
-      title: "Bathroom, kitchen or laundry renovation",
-      description:
-        "Rough-ins, fixture locations and fit-offs need to line up with the builder, the layout and the finished room.",
-      action: "Call about a renovation",
-    },
-    {
-      title: "New build or commercial project plumbing",
-      description:
-        "For project work, call through the stage, site location and what needs to be coordinated next.",
-      action: "Call about project work",
-    },
-  ],
-  serviceGroups: [
-    {
-      title: "Urgent repairs",
-      description:
-        "For plumbing issues that are active, messy or stopping the room from being used.",
-      items: ["Blocked drains", "Burst pipes", "Leaks", "Hot water faults"],
-    },
-    {
-      title: "Home plumbing",
-      description:
-        "Everyday work around the house, handled with a straight explanation before the fix.",
-      items: ["Taps and toilets", "Fixtures and pipework", "Hot water systems", "Gas installations"],
-    },
-    {
-      title: "Renovations and new builds",
-      description:
-        "Plumbing that needs to line up with the build, other trades and the final finish.",
-      items: ["Rough-ins", "Fit-offs", "Bathroom plumbing", "Kitchen and laundry plumbing"],
-    },
-    {
-      title: "Commercial and maintenance",
-      description:
-        "Practical support for businesses, maintenance jobs, fit-outs and coordinated works.",
-      items: ["Repairs", "Maintenance", "Fit-out plumbing", "Project coordination"],
-    },
-  ],
-  processSteps: [
-    {
-      title: "Call and explain what is happening",
-      description:
-        "Blocked, leaking, cold or being built? Start with the plain version of the problem.",
-    },
-    {
-      title: "Send photos if useful",
-      description:
-        "A photo of the fixture, drain, system or work area can make the first conversation clearer.",
-    },
-    {
-      title: "Get the next step explained",
-      description:
-        "You will know what makes sense next before the job turns into guesswork.",
-    },
-    {
-      title: "Work is completed properly and cleanly",
-      description:
-        "The focus is to finish the plumbing work neatly and without shortcuts.",
-    },
-  ],
-  workPhotos: [
-    {
-      title: "Drain investigation",
-      description: "Equipment-led checks for drainage issues.",
-      src: "/images/tech.JPEG",
-      alt: "Drain inspection equipment used on a plumbing job",
-    },
-    {
-      title: "Bathroom fit-offs",
-      description: "Finished plumbing for bathroom renovation work.",
-      src: "/images/bathroom.jpg",
-      alt: "Completed bathroom plumbing fit-off",
-    },
-    {
-      title: "Kitchen plumbing",
-      description: "Sink, tap and fixture work for kitchen spaces.",
-      src: "/images/sink%20and%20tap.jpg",
-      alt: "Kitchen sink and tap plumbing work",
-    },
-    {
-      title: "Fixture repairs",
-      description: "Leaks, taps and practical maintenance plumbing.",
-      src: "/images/tap.JPEG",
-      alt: "Outdoor tap plumbing repair",
-    },
-    {
-      title: "Bathroom fixtures",
-      description: "Toilets, basins and finished fixture installs.",
-      src: "/images/toilet%20and%20sink.JPEG",
-      alt: "Toilet and sink plumbing installation",
-    },
-    {
-      title: "New work and maintenance",
-      description: "Plumbing support for homes, businesses and projects.",
-      src: "/images/double%20sink.JPEG",
-      alt: "Double sink plumbing work",
-    },
-  ],
-  serviceAreas: [
-    "Campbelltown",
-    "Macarthur region",
-    "South West Sydney",
-    "Liverpool area",
-    "Camden and Narellan",
-    "Greater Sydney",
-  ],
-  projectRange: [
-    {
-      title: "Small fixes",
-      description:
-        "Taps, toilets, leaks, fixtures and the smaller jobs that still need to be done neatly.",
-      examples: ["Leaking fixtures", "Toilet repairs", "Tap replacements"],
-    },
-    {
-      title: "Problem solving",
-      description:
-        "Jobs where the cause matters, such as repeated blockages, hot water issues or hard-to-find leaks.",
-      examples: ["Drain investigation", "Hot water faults", "Practical repair advice"],
-    },
-    {
-      title: "Major projects",
-      description:
-        "Plumbing for renovations, new builds, commercial spaces and work that needs careful coordination.",
-      examples: ["Rough-ins", "Fit-offs", "Commercial maintenance"],
-    },
-  ],
-  reasons: [
-    {
-      title: "Clear communication",
-      description:
-        "You are told what is happening, what needs attention and what the next step looks like before work moves ahead.",
-    },
-    {
-      title: "Honest pricing",
-      description:
-        "The price conversation happens early, with the scope explained in plain language.",
-    },
-    {
-      title: "No shortcuts",
-      description:
-        "The aim is to fix the cause of the issue, not just make the visible problem disappear for the moment.",
-    },
-    {
-      title: "Long-term solutions",
-      description:
-        "Advice is based on what will hold up, especially for drains, hot water, renovations and repeat maintenance issues.",
-    },
-    {
-      title: "Residential, commercial and maintenance plumbing",
-      description:
-        "JK Plumbing Solutions works across homes, businesses, maintenance calls, renovations and new build plumbing.",
-    },
-    {
-      title: "Licensed workmanship",
-      description:
-        "Work is carried out under Plumbing Licence 477160C, with business details kept visible and easy to verify.",
-    },
-  ],
-  gallerySlots: [
-    "Blocked drain work",
-    "Hot water systems",
-    "Bathroom plumbing",
-    "Kitchen fit-offs",
-    "Commercial maintenance",
-    "New build plumbing",
-  ],
+  serviceAreas: {
+    base: "Campbelltown",
+    lines: ["Macarthur · Camden · Narellan", "Liverpool · South West Sydney"],
+    beyond: "And further into Sydney, depending on the job.",
+  },
 } as const;
+
+export type Situation = {
+  id: string;
+  tab: string;
+  title: string;
+  firstLabel: "Right now" | "Before you call";
+  first: string;
+  then: string;
+  note?: {
+    text: string;
+    source: { label: string; href: string };
+  };
+};
+
+const sydneyWaterFaults =
+  "https://www.sydneywater.com.au/water-the-environment/what-you-can-do/report-fault.html";
+const sydneyWaterBlockages =
+  "https://www.sydneywater.com.au/plumbing-building-developing/plumbing/wastewater-blockages/guide-licensed-plumbers.html";
+
+export const situations: Situation[] = [
+  {
+    id: "blocked",
+    tab: "Blocked",
+    title: "Toilet or drain backing up?",
+    firstLabel: "Right now",
+    first: "Stop flushing and turn the taps off. Anything you send down has nowhere to go.",
+    then: "We put a camera down the line to see what's causing it, then clear it with the jetter.",
+    note: {
+      text: "If the gully outside keeps overflowing while nothing inside is running, the problem is probably in Sydney Water's sewer. Call them on 13 20 90.",
+      source: { label: "Sydney Water", href: sydneyWaterBlockages },
+    },
+  },
+  {
+    id: "leaking",
+    tab: "Leaking",
+    title: "Water where it shouldn't be?",
+    firstLabel: "Right now",
+    first:
+      "Turn off the meter tap. It's usually right next to your water meter. Turn it the way the arrow points until you feel resistance.",
+    then: "We find where it's coming from and fix it, from a dripping tap to a burst pipe.",
+    note: {
+      text: "A leak between your water meter and your house is yours to fix, and Sydney Water says it needs a licensed plumber.",
+      source: { label: "Sydney Water", href: sydneyWaterFaults },
+    },
+  },
+  {
+    id: "hot-water",
+    tab: "No hot water",
+    title: "Hot water gone cold?",
+    firstLabel: "Right now",
+    first: "Check whether the system is gas or electric, and take a photo of the label on the unit.",
+    then: "We work out whether it needs a repair or a replacement, and talk you through it before any work starts.",
+  },
+  {
+    id: "gas",
+    tab: "Gas",
+    title: "Gas cooktop, heater or hot water connection?",
+    firstLabel: "Before you call",
+    first: "Know the appliance and where it's going. A photo of the spot helps.",
+    then: "Gas fitting and LPG installation: new connections and appliance installs.",
+  },
+  {
+    id: "renovating",
+    tab: "Renovating",
+    title: "Renovation or new build?",
+    firstLabel: "Before you call",
+    first: "Have the stage you're at, the suburb and your builder's timing handy.",
+    then: "We do the rough-in, then come back for the fit-off once the tiling's done, around your builder's schedule.",
+  },
+  {
+    id: "commercial",
+    tab: "Commercial",
+    title: "Shop, office or site?",
+    firstLabel: "Before you call",
+    first: "Tell us the premises, what's not working and when we can get access.",
+    then: "Fit-outs, maintenance and repairs for commercial premises.",
+  },
+];
+
+export type WorkPhoto = {
+  src: string;
+  alt: string;
+  caption: string;
+  width: number;
+  height: number;
+  ink: "ink" | "blue";
+  position?: string;
+};
+
+// Captions describe only what the photo shows; most come from the original
+// site's alt text. The ute crop leaves out the "24/7" badge on its canopy.
+export const workPhotos: WorkPhoto[] = [
+  {
+    src: "/images/ute-canopy.jpg",
+    alt: "The JK Plumbing ute: black canopy signwritten with 0447 798 126, with green jetter hose reels on the tray",
+    caption: "Our ute, with the jetter hose reels on the tray",
+    width: 1700,
+    height: 765,
+    ink: "blue",
+    position: "40% 30%",
+  },
+  {
+    src: "/images/tech.JPEG",
+    alt: "Drain inspection camera unit open on site, its screen showing the inside of a pipe",
+    caption: "The drain camera on site",
+    width: 1536,
+    height: 2048,
+    ink: "ink",
+    position: "50% 35%",
+  },
+  {
+    src: "/images/process%20toilet.JPEG",
+    alt: "Toilet job under way, with a hose reel and green hose beside the pan",
+    caption: "Toilet job under way",
+    width: 1536,
+    height: 2048,
+    ink: "ink",
+  },
+  {
+    src: "/images/bathroom.jpg",
+    alt: "Finished bathroom with a back-to-wall toilet, timber vanity, bath and green feature tiles",
+    caption: "Finished bathroom",
+    width: 1200,
+    height: 1600,
+    ink: "blue",
+  },
+  {
+    src: "/images/bathtub.jpg",
+    alt: "Freestanding bath with a brushed brass floor-mounted mixer",
+    caption: "Freestanding bath and floor mixer",
+    width: 1200,
+    height: 1600,
+    ink: "ink",
+  },
+  {
+    src: "/images/shower%20head.JPEG",
+    alt: "Brushed copper rail shower installed against large-format tiles",
+    caption: "Rail shower in brushed copper",
+    width: 1536,
+    height: 2048,
+    ink: "blue",
+  },
+  {
+    src: "/images/sink%20and%20tap.jpg",
+    alt: "Kitchen sink and mixer under a window",
+    caption: "Kitchen sink and mixer",
+    width: 1200,
+    height: 1600,
+    ink: "ink",
+  },
+  {
+    src: "/images/urinal.PNG",
+    alt: "Commercial urinals installed between partition panels",
+    caption: "Commercial urinals",
+    width: 1320,
+    height: 2868,
+    ink: "blue",
+    position: "50% 45%",
+  },
+];
